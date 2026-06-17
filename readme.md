@@ -1,26 +1,107 @@
-Darvas Screener Architecture & Walkthrough
-The Darvas Screener has been fully modernized. It now behaves like a lightning-fast interactive application rather than a slow, static script!
+<p align="center">
+  <img src="assets/darvas_box_header.png" alt="Darvas Box Screener Header" width="100%">
+</p>
 
-What We Achieved
-1. Zero-Wait Local Caching
-Instead of downloading 300+ days of data for 504 stocks directly from Yahoo Finance every single time the script runs (which takes 2-3 minutes), main.py now implements smart daily caching.
+# 📈 Darvas Box Screener
 
-How it works: When data is fetched, it is saved as a CSV file in the data/ folder, stamped with today's date.
-The Result: The first run of the day downloads the data. Every subsequent run that day reads the local data in milliseconds. Scanning all 504 stocks now takes less than 2 seconds.
-2. The Interactive Background Listener
-We have completely detached the calculation engine from the data fetcher by introducing listener.py.
+> A lightning-fast, interactive stock screener based on Nicolas Darvas's Box Theory, fully integrated with Google Sheets for a seamless, live dashboard experience!
 
-How it works: This lightweight script connects to your Google Sheet and quietly checks the Settings tab every 5 seconds.
-The Result: When you type a new window size in cell B1 of the Google Sheet, the listener detects the change, triggers the screener (which instantly reads the local cache), calculates the new Darvas Boxes, and pushes the updated data back to Google Sheets.
-This creates a seamless, interactive dashboard experience without ever leaving your browser!
+---
 
-TIP
+## 🌟 Overview
 
-To start your day:
+The **Darvas Box Screener** is a modernized, high-performance tool designed to identify stocks breaking out of consolidation zones (Darvas Boxes). It behaves like a live, interactive application rather than a static script. 
 
-Open PowerShell and run: python main.py (This seeds the cache for the day).
-Then run: python listener.py (Leave this terminal window open in the background).
-Open your Google Sheet, change the value in the Settings tab, and watch the other tabs update a few seconds later!
-NOTE
+Instead of waiting minutes for data downloads, it uses **Zero-Wait Local Caching**. Once the day's data is fetched, subsequent scans across 500+ stocks take less than **2 seconds**!
 
-If you ever want to force a fresh pull of data from Yahoo Finance (for example, to get updated afternoon prices if you seeded the cache in the morning), you can force it by running: python main.py --force-download
+What's more? It comes with a lightweight **Interactive Background Listener** that connects to your Google Sheet. Change your preferred window size in the sheet, and the listener instantly triggers a background recalculation, updating your entire dashboard in seconds—all without leaving your browser!
+
+---
+
+## 🚀 Key Features
+
+*   **⚡ Zero-Wait Local Caching:** Downloads historical data once per day and caches it locally (`data/` folder). Subsequent runs take mere milliseconds.
+*   **🔄 Interactive Google Sheets Dashboard:** Update settings directly in your Google Sheet, and watch the data update automatically in the background.
+*   **📊 Multi-Tab Output:** Automatically generates segmented lists:
+    *   **ALL_STOCKS:** Complete list of scanned and filtered stocks.
+    *   **TOP_DARVAS:** The top 30 highest-scoring stocks.
+    *   **FNO_CANDIDATES:** Filtered specifically for F&O (Futures & Options) candidates.
+*   **🎯 Customizable Darvas Window:** Adjust the look-back period (e.g., 20 days, 50 days) seamlessly on the fly.
+
+---
+
+## 🛠️ Setup & Installation
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/yourusername/Darvas-Screener.git
+cd Darvas-Screener
+```
+
+### 2. Install Dependencies
+Make sure you have Python installed, then run:
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Add Google Sheets Credentials 🔑 (CRITICAL STEP)
+To enable the interactive dashboard, you need to connect the screener to a Google Service Account. The `credentials.json` file is **intentionally omitted from GitHub** for security reasons.
+
+1. Go to the [Google Cloud Console](https://console.cloud.google.com/).
+2. Create a new project and enable the **Google Sheets API** and **Google Drive API**.
+3. Create a **Service Account** and generate a JSON key.
+4. Rename the downloaded JSON file to `credentials.json`.
+5. Place the `credentials.json` file inside the `dashboard/` folder in your project directory:
+   ```text
+   Darvas-Screener/
+   ├── dashboard/
+   │   └── credentials.json   <-- Place it here!
+   ├── ...
+   ```
+6. Share your target Google Sheet with the email address of the service account you just created.
+
+---
+
+## 🎮 How to Use
+
+### Step 1: Initialize the Day's Cache
+Open your terminal or PowerShell and run the main script to seed the day's data. This takes a minute or two as it fetches data from Yahoo Finance.
+```bash
+python main.py
+```
+
+### Step 2: Start the Background Listener
+In a separate terminal window, start the listener. **Leave this terminal open in the background.**
+```bash
+python listener.py
+```
+
+### Step 3: Use the Interactive Dashboard
+1. Open your connected Google Sheet.
+2. Go to the **Settings** tab.
+3. Change the value in cell **B1** (Darvas Window Days) to your desired timeframe (e.g., from `20` to `50`).
+4. The listener will detect the change within 5 seconds, recalculate using the local cache, and push the updated **ALL_STOCKS**, **TOP_DARVAS**, and **FNO_CANDIDATES** tabs immediately!
+
+### Optional: Force Download
+If you want to pull fresh afternoon prices (if you originally seeded the cache in the morning), you can force a fresh download bypassing the cache:
+```bash
+python main.py --force-download
+```
+
+---
+
+## 📁 Project Structure
+
+*   `main.py` - Core screener logic and caching engine.
+*   `listener.py` - Background service that monitors Google Sheets for setting changes.
+*   `darvas.py` - Darvas Box mathematical logic.
+*   `indicators.py` - Technical indicator calculations.
+*   `google_sheets.py` - Handles authentication and data pushing to Google Sheets.
+*   `symbols/` - Directory containing the CSV of stocks to scan (e.g., `nifty500_master.csv`).
+*   `data/` - Daily cache directory for Yahoo Finance data (auto-generated).
+*   `dashboard/` - Holds local CSV backups and your `credentials.json`.
+
+---
+
+## 📝 License
+This project is open-source and available under the [MIT License](LICENSE).
