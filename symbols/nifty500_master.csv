@@ -1,0 +1,505 @@
+symbol,company,is_fno
+360ONE,360 ONE WAM Ltd.,NO
+3MINDIA,3M India Ltd.,NO
+ABB,ABB India Ltd.,YES
+ACC,ACC Ltd.,YES
+ACMESOLAR,ACME Solar Holdings Ltd.,NO
+AIAENG,AIA Engineering Ltd.,NO
+APLAPOLLO,APL Apollo Tubes Ltd.,NO
+AUBANK,AU Small Finance Bank Ltd.,YES
+AWL,AWL Agri Business Ltd.,NO
+AADHARHFC,Aadhar Housing Finance Ltd.,NO
+AARTIIND,Aarti Industries Ltd.,YES
+AAVAS,Aavas Financiers Ltd.,NO
+ABBOTINDIA,Abbott India Ltd.,YES
+ACE,Action Construction Equipment Ltd.,NO
+ACUTAAS,Acutaas Chemicals Ltd.,NO
+ADANIENSOL,Adani Energy Solutions Ltd.,NO
+ADANIENT,Adani Enterprises Ltd.,YES
+ADANIGREEN,Adani Green Energy Ltd.,NO
+ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,YES
+ADANIPOWER,Adani Power Ltd.,NO
+ATGL,Adani Total Gas Ltd.,NO
+ABCAPITAL,Aditya Birla Capital Ltd.,YES
+ABFRL,Aditya Birla Fashion and Retail Ltd.,YES
+ABLBL,Aditya Birla Lifestyle Brands Ltd.,NO
+ABREL,Aditya Birla Real Estate Ltd.,NO
+ABSLAMC,Aditya Birla Sun Life AMC Ltd.,NO
+CPPLUS,Aditya Infotech Ltd.,NO
+AEGISLOG,Aegis Logistics Ltd.,NO
+AEGISVOPAK,Aegis Vopak Terminals Ltd.,NO
+AFCONS,Afcons Infrastructure Ltd.,NO
+AFFLE,Affle 3i Ltd.,NO
+AJANTPHARM,Ajanta Pharmaceuticals Ltd.,NO
+ALKEM,Alkem Laboratories Ltd.,YES
+ABDL,Allied Blenders and Distillers Ltd.,NO
+ARE&M,Amara Raja Energy & Mobility Ltd.,NO
+AMBER,Amber Enterprises India Ltd.,NO
+AMBUJACEM,Ambuja Cements Ltd.,YES
+ANANDRATHI,Anand Rathi Wealth Ltd.,NO
+ANANTRAJ,Anant Raj Ltd.,NO
+ANGELONE,Angel One Ltd.,NO
+ANTHEM,Anthem Biosciences Ltd.,NO
+ANURAS,Anupam Rasayan India Ltd.,NO
+APARINDS,Apar Industries Ltd.,NO
+APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,YES
+APOLLOTYRE,Apollo Tyres Ltd.,YES
+APTUS,Aptus Value Housing Finance India Ltd.,NO
+ASAHIINDIA,Asahi India Glass Ltd.,NO
+ASHOKLEY,Ashok Leyland Ltd.,YES
+ASIANPAINT,Asian Paints Ltd.,YES
+ASTERDM,Aster DM Healthcare Ltd.,NO
+ASTRAL,Astral Ltd.,YES
+ATHERENERG,Ather Energy Ltd.,NO
+ATUL,Atul Ltd.,YES
+AUROPHARMA,Aurobindo Pharma Ltd.,YES
+AIIL,Authum Investment & Infrastructure Ltd.,NO
+DMART,Avenue Supermarts Ltd.,NO
+AXISBANK,Axis Bank Ltd.,YES
+BEML,BEML Ltd.,NO
+BLS,BLS International Services Ltd.,NO
+BSE,BSE Ltd.,NO
+BAJAJ-AUTO,Bajaj Auto Ltd.,YES
+BAJFINANCE,Bajaj Finance Ltd.,YES
+BAJAJFINSV,Bajaj Finserv Ltd.,YES
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd.,NO
+BAJAJHFL,Bajaj Housing Finance Ltd.,NO
+BALKRISIND,Balkrishna Industries Ltd.,YES
+BALRAMCHIN,Balrampur Chini Mills Ltd.,YES
+BANDHANBNK,Bandhan Bank Ltd.,YES
+BANKBARODA,Bank of Baroda,YES
+BANKINDIA,Bank of India,NO
+MAHABANK,Bank of Maharashtra,NO
+BATAINDIA,Bata India Ltd.,YES
+BAYERCROP,Bayer Cropscience Ltd.,NO
+BELRISE,Belrise Industries Ltd.,NO
+BERGEPAINT,Berger Paints India Ltd.,YES
+BDL,Bharat Dynamics Ltd.,NO
+BEL,Bharat Electronics Ltd.,YES
+BHARATFORG,Bharat Forge Ltd.,YES
+BHEL,Bharat Heavy Electricals Ltd.,YES
+BPCL,Bharat Petroleum Corporation Ltd.,YES
+BHARTIARTL,Bharti Airtel Ltd.,YES
+BHARTIHEXA,Bharti Hexacom Ltd.,NO
+BIKAJI,Bikaji Foods International Ltd.,NO
+GROWW,Billionbrains Garage Ventures Ltd.,NO
+BIOCON,Biocon Ltd.,YES
+BSOFT,Birlasoft Ltd.,YES
+BLUEDART,Blue Dart Express Ltd.,NO
+BLUEJET,Blue Jet Healthcare Ltd.,NO
+BLUESTARCO,Blue Star Ltd.,NO
+BBTC,Bombay Burmah Trading Corporation Ltd.,NO
+BOSCHLTD,Bosch Ltd.,YES
+FIRSTCRY,Brainbees Solutions Ltd.,NO
+BRIGADE,Brigade Enterprises Ltd.,NO
+BRITANNIA,Britannia Industries Ltd.,YES
+MAPMYINDIA,C.E. Info Systems Ltd.,NO
+CCL,CCL Products (I) Ltd.,NO
+CESC,CESC Ltd.,NO
+CGPOWER,CG Power and Industrial Solutions Ltd.,NO
+CIEINDIA,CIE Automotive India Ltd.,NO
+CRISIL,CRISIL Ltd.,NO
+CANFINHOME,Can Fin Homes Ltd.,YES
+CANBK,Canara Bank,YES
+CANHLIFE,Canara HSBC Life Insurance Company Ltd.,NO
+CAPLIPOINT,Caplin Point Laboratories Ltd.,NO
+CGCL,Capri Global Capital Ltd.,NO
+CARBORUNIV,Carborundum Universal Ltd.,NO
+CARTRADE,Cartrade Tech Ltd.,NO
+CASTROLIND,Castrol India Ltd.,NO
+CEATLTD,Ceat Ltd.,NO
+CEMPRO,Cemindia Projects Ltd.,NO
+CENTRALBK,Central Bank of India,NO
+CDSL,Central Depository Services (India) Ltd.,NO
+CHALET,Chalet Hotels Ltd.,NO
+CHAMBLFERT,Chambal Fertilizers & Chemicals Ltd.,YES
+CHENNPETRO,Chennai Petroleum Corporation Ltd.,NO
+CHOICEIN,Choice International Ltd.,NO
+CHOLAHLDNG,Cholamandalam Financial Holdings Ltd.,NO
+CHOLAFIN,Cholamandalam Investment and Finance Company Ltd.,YES
+CIPLA,Cipla Ltd.,YES
+CUB,City Union Bank Ltd.,YES
+CLEAN,Clean Science and Technology Ltd.,NO
+COALINDIA,Coal India Ltd.,YES
+COCHINSHIP,Cochin Shipyard Ltd.,NO
+COFORGE,Coforge Ltd.,YES
+COHANCE,Cohance Lifesciences Ltd.,NO
+COLPAL,Colgate Palmolive (India) Ltd.,YES
+CAMS,Computer Age Management Services Ltd.,NO
+CONCORDBIO,Concord Biotech Ltd.,NO
+CONCOR,Container Corporation of India Ltd.,YES
+COROMANDEL,Coromandel International Ltd.,YES
+CRAFTSMAN,Craftsman Automation Ltd.,NO
+CREDITACC,CreditAccess Grameen Ltd.,NO
+CROMPTON,Crompton Greaves Consumer Electricals Ltd.,YES
+CUMMINSIND,Cummins India Ltd.,YES
+CYIENT,Cyient Ltd.,NO
+DCMSHRIRAM,DCM Shriram Ltd.,NO
+DLF,DLF Ltd.,YES
+DOMS,DOMS Industries Ltd.,NO
+DABUR,Dabur India Ltd.,YES
+DALBHARAT,Dalmia Bharat Ltd.,YES
+DATAPATTNS,Data Patterns (India) Ltd.,NO
+DEEPAKFERT,Deepak Fertilisers & Petrochemicals Corp. Ltd.,NO
+DEEPAKNTR,Deepak Nitrite Ltd.,YES
+DELHIVERY,Delhivery Ltd.,NO
+DEVYANI,Devyani International Ltd.,NO
+DIVISLAB,Divi's Laboratories Ltd.,YES
+DIXON,Dixon Technologies (India) Ltd.,YES
+LALPATHLAB,Dr. Lal Path Labs Ltd.,YES
+DRREDDY,Dr. Reddy's Laboratories Ltd.,YES
+DUMMYVEDL1,Dummy Vedanta Ltd. 1,NO
+DUMMYVEDL2,Dummy Vedanta Ltd. 2,NO
+DUMMYVEDL3,Dummy Vedanta Ltd. 3,NO
+DUMMYVEDL4,Dummy Vedanta Ltd. 4,NO
+EIDPARRY,E.I.D. Parry (India) Ltd.,NO
+EIHOTEL,EIH Ltd.,NO
+EICHERMOT,Eicher Motors Ltd.,YES
+ELECON,Elecon Engineering Co. Ltd.,NO
+ELGIEQUIP,Elgi Equipments Ltd.,NO
+EMAMILTD,Emami Ltd.,NO
+EMCURE,Emcure Pharmaceuticals Ltd.,NO
+EMMVEE,Emmvee Photovoltaic Power Ltd.,NO
+ENDURANCE,Endurance Technologies Ltd.,NO
+ENGINERSIN,Engineers India Ltd.,NO
+ERIS,Eris Lifesciences Ltd.,NO
+ESCORTS,Escorts Kubota Ltd.,YES
+ETERNAL,Eternal Ltd.,NO
+EXIDEIND,Exide Industries Ltd.,YES
+NYKAA,FSN E-Commerce Ventures Ltd.,NO
+FEDERALBNK,Federal Bank Ltd.,YES
+FACT,Fertilisers and Chemicals Travancore Ltd.,NO
+FINCABLES,Finolex Cables Ltd.,NO
+FSL,Firstsource Solutions Ltd.,NO
+FIVESTAR,Five-Star Business Finance Ltd.,NO
+FORCEMOT,Force Motors Ltd.,NO
+FORTIS,Fortis Healthcare Ltd.,NO
+GAIL,GAIL (India) Ltd.,YES
+GVT&D,GE Vernova T&D India Ltd.,NO
+GMRAIRPORT,GMR Airports Ltd.,YES
+GABRIEL,Gabriel India Ltd.,NO
+GALLANTT,Gallantt Ispat Ltd.,NO
+GRSE,Garden Reach Shipbuilders & Engineers Ltd.,NO
+GICRE,General Insurance Corporation of India,NO
+GILLETTE,Gillette India Ltd.,NO
+GLAND,Gland Pharma Ltd.,NO
+GLAXO,Glaxosmithkline Pharmaceuticals Ltd.,NO
+GLENMARK,Glenmark Pharmaceuticals Ltd.,YES
+MEDANTA,Global Health Ltd.,NO
+GODIGIT,Go Digit General Insurance Ltd.,NO
+GPIL,Godawari Power & Ispat Ltd.,NO
+GODFRYPHLP,Godfrey Phillips India Ltd.,NO
+GODREJCP,Godrej Consumer Products Ltd.,YES
+GODREJIND,Godrej Industries Ltd.,NO
+GODREJPROP,Godrej Properties Ltd.,YES
+GRANULES,Granules India Ltd.,YES
+GRAPHITE,Graphite India Ltd.,NO
+GRASIM,Grasim Industries Ltd.,YES
+GRAVITA,Gravita India Ltd.,NO
+GESHIP,Great Eastern Shipping Co. Ltd.,NO
+FLUOROCHEM,Gujarat Fluorochemicals Ltd.,NO
+GMDCLTD,Gujarat Mineral Development Corporation Ltd.,NO
+HEG,H.E.G. Ltd.,NO
+HBLENGINE,HBL Engineering Ltd.,NO
+HCLTECH,HCL Technologies Ltd.,YES
+HDBFS,HDB Financial Services Ltd.,NO
+HDFCAMC,HDFC Asset Management Company Ltd.,YES
+HDFCBANK,HDFC Bank Ltd.,YES
+HDFCLIFE,HDFC Life Insurance Company Ltd.,YES
+HFCL,HFCL Ltd.,NO
+HAVELLS,Havells India Ltd.,YES
+HEROMOTOCO,Hero MotoCorp Ltd.,YES
+HEXT,Hexaware Technologies Ltd.,NO
+HSCL,Himadri Speciality Chemical Ltd.,NO
+HINDALCO,Hindalco Industries Ltd.,YES
+HAL,Hindustan Aeronautics Ltd.,YES
+HINDCOPPER,Hindustan Copper Ltd.,YES
+HINDPETRO,Hindustan Petroleum Corporation Ltd.,YES
+HINDUNILVR,Hindustan Unilever Ltd.,YES
+HINDZINC,Hindustan Zinc Ltd.,NO
+POWERINDIA,Hitachi Energy India Ltd.,NO
+HOMEFIRST,Home First Finance Company India Ltd.,NO
+HONASA,Honasa Consumer Ltd.,NO
+HONAUT,Honeywell Automation India Ltd.,NO
+HUDCO,Housing & Urban Development Corporation Ltd.,NO
+HYUNDAI,Hyundai Motor India Ltd.,NO
+ICICIBANK,ICICI Bank Ltd.,YES
+ICICIGI,ICICI Lombard General Insurance Company Ltd.,YES
+ICICIAMC,ICICI Prudential Asset Management Company Ltd.,NO
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd.,YES
+IDBI,IDBI Bank Ltd.,NO
+IDFCFIRSTB,IDFC First Bank Ltd.,YES
+IFCI,IFCI Ltd.,NO
+IIFL,IIFL Finance Ltd.,NO
+IRB,IRB Infrastructure Developers Ltd.,NO
+IRCON,IRCON International Ltd.,NO
+ITCHOTELS,ITC Hotels Ltd.,NO
+ITC,ITC Ltd.,YES
+ITI,ITI Ltd.,NO
+INDGN,Indegene Ltd.,NO
+INDIACEM,India Cements Ltd.,YES
+INDIAMART,Indiamart Intermesh Ltd.,YES
+INDIANB,Indian Bank,NO
+IEX,Indian Energy Exchange Ltd.,YES
+INDHOTEL,Indian Hotels Co. Ltd.,YES
+IOC,Indian Oil Corporation Ltd.,YES
+IOB,Indian Overseas Bank,NO
+IRCTC,Indian Railway Catering And Tourism Corporation Ltd.,YES
+IRFC,Indian Railway Finance Corporation Ltd.,NO
+IREDA,Indian Renewable Energy Development Agency Ltd.,NO
+IGL,Indraprastha Gas Ltd.,YES
+INDUSTOWER,Indus Towers Ltd.,NO
+INDUSINDBK,IndusInd Bank Ltd.,YES
+NAUKRI,Info Edge (India) Ltd.,YES
+INFY,Infosys Ltd.,YES
+INOXWIND,Inox Wind Ltd.,NO
+INTELLECT,Intellect Design Arena Ltd.,NO
+INDIGO,InterGlobe Aviation Ltd.,YES
+IGIL,International Gemological Institute Ltd.,NO
+IKS,Inventurus Knowledge Solutions Ltd.,NO
+IPCALAB,Ipca Laboratories Ltd.,YES
+JBCHEPHARM,J.B. Chemicals & Pharmaceuticals Ltd.,NO
+JKCEMENT,J.K. Cement Ltd.,NO
+JBMA,JBM Auto Ltd.,NO
+JKTYRE,JK Tyre & Industries Ltd.,NO
+JMFINANCIL,JM Financial Ltd.,NO
+JSWCEMENT,JSW Cement Ltd.,NO
+JSWDULUX,JSW Dulux Ltd.,NO
+JSWENERGY,JSW Energy Ltd.,NO
+JSWINFRA,JSW Infrastructure Ltd.,NO
+JSWSTEEL,JSW Steel Ltd.,YES
+JAINREC,Jain Resource Recycling Ltd.,NO
+JPPOWER,Jaiprakash Power Ventures Ltd.,NO
+J&KBANK,Jammu & Kashmir Bank Ltd.,NO
+JINDALSAW,Jindal Saw Ltd.,NO
+JSL,Jindal Stainless Ltd.,NO
+JINDALSTEL,Jindal Steel Ltd.,YES
+JIOFIN,Jio Financial Services Ltd.,NO
+JUBLFOOD,Jubilant Foodworks Ltd.,YES
+JUBLINGREA,Jubilant Ingrevia Ltd.,NO
+JUBLPHARMA,Jubilant Pharmova Ltd.,NO
+JWL,Jupiter Wagons Ltd.,NO
+JYOTICNC,Jyoti CNC Automation Ltd.,NO
+KPRMILL,K.P.R. Mill Ltd.,NO
+KEI,KEI Industries Ltd.,NO
+KPITTECH,KPIT Technologies Ltd.,NO
+KAJARIACER,Kajaria Ceramics Ltd.,NO
+KPIL,Kalpataru Projects International Ltd.,NO
+KALYANKJIL,Kalyan Jewellers India Ltd.,NO
+KARURVYSYA,Karur Vysya Bank Ltd.,NO
+KAYNES,Kaynes Technology India Ltd.,NO
+KEC,Kec International Ltd.,NO
+KFINTECH,Kfin Technologies Ltd.,NO
+KIRLOSENG,Kirloskar Oil Eng Ltd.,NO
+KOTAKBANK,Kotak Mahindra Bank Ltd.,YES
+KIMS,Krishna Institute of Medical Sciences Ltd.,NO
+LTF,L&T Finance Ltd.,NO
+LTTS,L&T Technology Services Ltd.,YES
+LGEINDIA,LG Electronics India Ltd.,NO
+LICHSGFIN,LIC Housing Finance Ltd.,YES
+LTFOODS,LT Foods Ltd.,NO
+LTM,LTM Ltd.,NO
+LT,Larsen & Toubro Ltd.,YES
+LATENTVIEW,Latent View Analytics Ltd.,NO
+LAURUSLABS,Laurus Labs Ltd.,YES
+THELEELA,Leela Palaces Hotels & Resorts Ltd.,NO
+LEMONTREE,Lemon Tree Hotels Ltd.,NO
+LENSKART,Lenskart Solutions Ltd.,NO
+LICI,Life Insurance Corporation of India,NO
+LINDEINDIA,Linde India Ltd.,NO
+LLOYDSME,Lloyds Metals And Energy Ltd.,NO
+LODHA,Lodha Developers Ltd.,NO
+LUPIN,Lupin Ltd.,YES
+MMTC,MMTC Ltd.,NO
+MRF,MRF Ltd.,YES
+MGL,Mahanagar Gas Ltd.,YES
+M&MFIN,Mahindra & Mahindra Financial Services Ltd.,YES
+M&M,Mahindra & Mahindra Ltd.,YES
+MANAPPURAM,Manappuram Finance Ltd.,YES
+MRPL,Mangalore Refinery & Petrochemicals Ltd.,NO
+MANKIND,Mankind Pharma Ltd.,NO
+MARICO,Marico Ltd.,YES
+MARUTI,Maruti Suzuki India Ltd.,YES
+MFSL,Max Financial Services Ltd.,YES
+MAXHEALTH,Max Healthcare Institute Ltd.,NO
+MAZDOCK,Mazagoan Dock Shipbuilders Ltd.,NO
+MEESHO,Meesho Ltd.,NO
+MINDACORP,Minda Corporation Ltd.,NO
+MSUMI,Motherson Sumi Wiring India Ltd.,NO
+MOTILALOFS,Motilal Oswal Financial Services Ltd.,NO
+MPHASIS,MphasiS Ltd.,YES
+MCX,Multi Commodity Exchange of India Ltd.,YES
+MUTHOOTFIN,Muthoot Finance Ltd.,YES
+NATCOPHARM,NATCO Pharma Ltd.,NO
+NBCC,NBCC (India) Ltd.,NO
+NCC,NCC Ltd.,NO
+NHPC,NHPC Ltd.,NO
+NLCINDIA,NLC India Ltd.,NO
+NMDC,NMDC Ltd.,YES
+NSLNISP,NMDC Steel Ltd.,NO
+NTPCGREEN,NTPC Green Energy Ltd.,NO
+NTPC,NTPC Ltd.,YES
+NH,Narayana Hrudayalaya Ltd.,NO
+NATIONALUM,National Aluminium Co. Ltd.,YES
+NAVA,Nava Ltd.,NO
+NAVINFLUOR,Navin Fluorine International Ltd.,YES
+NESTLEIND,Nestle India Ltd.,YES
+NETWEB,Netweb Technologies India Ltd.,NO
+NEULANDLAB,Neuland Laboratories Ltd.,NO
+NEWGEN,Newgen Software Technologies Ltd.,NO
+NAM-INDIA,Nippon Life India Asset Management Ltd.,NO
+NIVABUPA,Niva Bupa Health Insurance Company Ltd.,NO
+NUVAMA,Nuvama Wealth Management Ltd.,NO
+NUVOCO,Nuvoco Vistas Corporation Ltd.,NO
+OBEROIRLTY,Oberoi Realty Ltd.,YES
+ONGC,Oil & Natural Gas Corporation Ltd.,YES
+OIL,Oil India Ltd.,NO
+OLAELEC,Ola Electric Mobility Ltd.,NO
+OLECTRA,Olectra Greentech Ltd.,NO
+PAYTM,One 97 Communications Ltd.,NO
+ONESOURCE,Onesource Specialty Pharma Ltd.,NO
+OFSS,Oracle Financial Services Software Ltd.,YES
+POLICYBZR,PB Fintech Ltd.,NO
+PCBL,PCBL Chemical Ltd.,NO
+PGEL,PG Electroplast Ltd.,NO
+PIIND,PI Industries Ltd.,YES
+PNBHOUSING,PNB Housing Finance Ltd.,NO
+PTCIL,PTC Industries Ltd.,NO
+PVRINOX,PVR INOX Ltd.,YES
+PAGEIND,Page Industries Ltd.,YES
+PARADEEP,Paradeep Phosphates Ltd.,NO
+PATANJALI,Patanjali Foods Ltd.,NO
+PERSISTENT,Persistent Systems Ltd.,NO
+PETRONET,Petronet LNG Ltd.,YES
+PFIZER,Pfizer Ltd.,NO
+PHOENIXLTD,Phoenix Mills Ltd.,NO
+PWL,Physicswallah Ltd.,NO
+PIDILITIND,Pidilite Industries Ltd.,YES
+PINELABS,Pine Labs Ltd.,NO
+PIRAMALFIN,Piramal Finance Ltd.,NO
+PPLPHARMA,Piramal Pharma Ltd.,NO
+POLYMED,Poly Medicure Ltd.,NO
+POLYCAB,Polycab India Ltd.,YES
+POONAWALLA,Poonawalla Fincorp Ltd.,NO
+PFC,Power Finance Corporation Ltd.,YES
+POWERGRID,Power Grid Corporation of India Ltd.,YES
+PREMIERENE,Premier Energies Ltd.,NO
+PRESTIGE,Prestige Estates Projects Ltd.,NO
+PNB,Punjab National Bank,YES
+RRKABEL,R R Kabel Ltd.,NO
+RBLBANK,RBL Bank Ltd.,YES
+RECLTD,REC Ltd.,YES
+RHIM,RHI MAGNESITA INDIA LTD.,NO
+RITES,RITES Ltd.,NO
+RADICO,Radico Khaitan Ltd,NO
+RVNL,Rail Vikas Nigam Ltd.,NO
+RAILTEL,Railtel Corporation Of India Ltd.,NO
+RAINBOW,Rainbow Childrens Medicare Ltd.,NO
+RKFORGE,Ramkrishna Forgings Ltd.,NO
+REDINGTON,Redington Ltd.,NO
+RELIANCE,Reliance Industries Ltd.,YES
+RPOWER,Reliance Power Ltd.,NO
+SBFC,SBFC Finance Ltd.,NO
+SBICARD,SBI Cards and Payment Services Ltd.,YES
+SBILIFE,SBI Life Insurance Company Ltd.,YES
+SJVN,SJVN Ltd.,NO
+SRF,SRF Ltd.,YES
+SAGILITY,Sagility Ltd.,NO
+SAILIFE,Sai Life Sciences Ltd.,NO
+SAMMAANCAP,Sammaan Capital Ltd.,NO
+MOTHERSON,Samvardhana Motherson International Ltd.,YES
+SAPPHIRE,Sapphire Foods India Ltd.,NO
+SARDAEN,Sarda Energy and Minerals Ltd.,NO
+SAREGAMA,Saregama India Ltd,NO
+SCHAEFFLER,Schaeffler India Ltd.,NO
+SCHNEIDER,Schneider Electric Infrastructure Ltd.,NO
+SCI,Shipping Corporation of India Ltd.,NO
+SHREECEM,Shree Cement Ltd.,YES
+SHRIRAMFIN,Shriram Finance Ltd.,YES
+SHYAMMETL,Shyam Metalics and Energy Ltd.,NO
+ENRIN,Siemens Energy India Ltd.,NO
+SIEMENS,Siemens Ltd.,YES
+SIGNATURE,Signatureglobal (India) Ltd.,NO
+SOBHA,Sobha Ltd.,NO
+SOLARINDS,Solar Industries India Ltd.,NO
+SONACOMS,Sona BLW Precision Forgings Ltd.,NO
+SONATSOFTW,Sonata Software Ltd.,NO
+STARHEALTH,Star Health and Allied Insurance Company Ltd.,NO
+SBIN,State Bank of India,YES
+SAIL,Steel Authority of India Ltd.,YES
+SUMICHEM,Sumitomo Chemical India Ltd.,NO
+SUNPHARMA,Sun Pharmaceutical Industries Ltd.,YES
+SUNTV,Sun TV Network Ltd.,YES
+SUNDARMFIN,Sundaram Finance Ltd.,NO
+SUPREMEIND,Supreme Industries Ltd.,NO
+SPLPETRO,Supreme Petrochem Ltd.,NO
+SUZLON,Suzlon Energy Ltd.,NO
+SWANCORP,Swan Corp Ltd.,NO
+SWIGGY,Swiggy Ltd.,NO
+SYNGENE,Syngene International Ltd.,YES
+SYRMA,Syrma SGS Technology Ltd.,NO
+TBOTEK,TBO Tek Ltd.,NO
+TVSMOTOR,TVS Motor Company Ltd.,YES
+TATACAP,Tata Capital Ltd.,NO
+TATACHEM,Tata Chemicals Ltd.,YES
+TATACOMM,Tata Communications Ltd.,YES
+TCS,Tata Consultancy Services Ltd.,YES
+TATACONSUM,Tata Consumer Products Ltd.,YES
+TATAELXSI,Tata Elxsi Ltd.,NO
+TATAINVEST,Tata Investment Corporation Ltd.,NO
+TMCV,Tata Motors Ltd.,NO
+TMPV,Tata Motors Passenger Vehicles Ltd.,NO
+TATAPOWER,Tata Power Co. Ltd.,YES
+TATASTEEL,Tata Steel Ltd.,YES
+TATATECH,Tata Technologies Ltd.,NO
+TTML,Tata Teleservices (Maharashtra) Ltd.,NO
+TECHM,Tech Mahindra Ltd.,YES
+TECHNOE,Techno Electric & Engineering Company Ltd.,NO
+TEGA,Tega Industries Ltd.,NO
+TEJASNET,Tejas Networks Ltd.,NO
+TENNIND,Tenneco Clean Air India Ltd.,NO
+NIACL,The New India Assurance Company Ltd.,NO
+RAMCOCEM,The Ramco Cements Ltd.,YES
+THERMAX,Thermax Ltd.,NO
+TIMKEN,Timken India Ltd.,NO
+TITAGARH,Titagarh Rail Systems Ltd.,NO
+TITAN,Titan Company Ltd.,YES
+TORNTPHARM,Torrent Pharmaceuticals Ltd.,YES
+TORNTPOWER,Torrent Power Ltd.,NO
+TARIL,Transformers And Rectifiers (India) Ltd.,NO
+TRAVELFOOD,Travel Food Services Ltd.,NO
+TRENT,Trent Ltd.,YES
+TRIDENT,Trident Ltd.,NO
+TRITURBINE,Triveni Turbine Ltd.,NO
+TIINDIA,Tube Investments of India Ltd.,NO
+UCOBANK,UCO Bank,NO
+UNOMINDA,UNO Minda Ltd.,NO
+UPL,UPL Ltd.,YES
+UTIAMC,UTI Asset Management Company Ltd.,NO
+ULTRACEMCO,UltraTech Cement Ltd.,YES
+UNIONBANK,Union Bank of India,NO
+UBL,United Breweries Ltd.,YES
+UNITDSPR,United Spirits Ltd.,NO
+URBANCO,Urban Company Ltd.,NO
+USHAMART,Usha Martin Ltd.,NO
+VTL,Vardhman Textiles Ltd.,NO
+VBL,Varun Beverages Ltd.,NO
+VEDL,Vedanta Ltd.,YES
+VIJAYA,Vijaya Diagnostic Centre Ltd.,NO
+VMM,Vishal Mega Mart Ltd.,NO
+IDEA,Vodafone Idea Ltd.,YES
+VOLTAS,Voltas Ltd.,YES
+WAAREEENER,Waaree Energies Ltd.,NO
+WELCORP,Welspun Corp Ltd.,NO
+WELSPUNLIV,Welspun Living Ltd.,NO
+WHIRLPOOL,Whirlpool of India Ltd.,NO
+WIPRO,Wipro Ltd.,YES
+WOCKPHARMA,Wockhardt Ltd.,NO
+YESBANK,Yes Bank Ltd.,NO
+ZFCVINDIA,ZF Commercial Vehicle Control Systems India Ltd.,NO
+ZEEL,Zee Entertainment Enterprises Ltd.,YES
+ZENTEC,Zen Technologies Ltd.,NO
+ZENSARTECH,Zensar Technolgies Ltd.,NO
+ZYDUSLIFE,Zydus Lifesciences Ltd.,YES
+ZYDUSWELL,Zydus Wellness Ltd.,NO
+ECLERX,eClerx Services Ltd.,NO
